@@ -4,4 +4,3 @@ erpbrasil.base
 esociallib
 pymupdf
 pypdf
-xlsxwriter
