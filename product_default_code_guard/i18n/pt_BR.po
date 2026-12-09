@@ -1,0 +1,84 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* product_default_code_guard
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: product_default_code_guard
+#. odoo-python
+#: code:addons/product_default_code_guard/models/product_template.py:0
+msgid ""
+"Another product already has the internal reference %(code)s (ignoring case "
+"and blanks): %(names)s."
+msgstr ""
+"Já existe outro produto com a referência interna %(code)s (desconsiderando "
+"maiúsculas/minúsculas e espaços): %(names)s."
+
+#. module: product_default_code_guard
+#: model:ir.model,name:product_default_code_guard.model_product_template
+msgid "Product"
+msgstr "Produto"
+
+#. module: product_default_code_guard
+#: model:ir.model,name:product_default_code_guard.model_product_product
+msgid "Product Variant"
+msgstr "Variante do produto"
+
+#. module: product_default_code_guard
+#. odoo-python
+#: code:addons/product_default_code_guard/models/product_template.py:0
+msgid "Product with the same name"
+msgstr "Produto com o mesmo nome"
+
+#. module: product_default_code_guard
+#. odoo-python
+#: code:addons/product_default_code_guard/models/product_template.py:0
+msgid "Similar internal reference"
+msgstr "Referência interna semelhante"
+
+#. module: product_default_code_guard
+#: model:ir.model,name:product_default_code_guard.model_product_supplierinfo
+msgid "Supplier Pricelist"
+msgstr "Lista de preços do fornecedor"
+
+#. module: product_default_code_guard
+#. odoo-python
+#: code:addons/product_default_code_guard/models/product_supplierinfo.py:0
+msgid "The code %(code)s of this vendor is already used for: %(names)s."
+msgstr "O código %(code)s deste fornecedor já é usado para: %(names)s."
+
+#. module: product_default_code_guard
+#. odoo-python
+#: code:addons/product_default_code_guard/models/product_template.py:0
+msgid ""
+"There is already a product with this name: %(names)s. Check whether you are "
+"not creating a duplicate."
+msgstr ""
+"Já existe um produto com este nome: %(names)s. Verifique se você não está "
+"criando um cadastro duplicado."
+
+#. module: product_default_code_guard
+#. odoo-python
+#: code:addons/product_default_code_guard/models/product_product.py:0
+msgid ""
+"There is already another active product with the internal reference "
+"%(code)s. Use another reference or leave it empty."
+msgstr ""
+"Já existe outro produto ativo com a referência interna %(code)s. Use outra "
+"referência ou deixe o campo em branco."
+
+#. module: product_default_code_guard
+#. odoo-python
+#: code:addons/product_default_code_guard/models/product_supplierinfo.py:0
+msgid "Vendor code already in use"
+msgstr "Código do fornecedor já em uso"
